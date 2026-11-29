@@ -426,7 +426,7 @@ Shield Insurance operates through multiple policies, cities, customer segments, 
 
 
 
-* Business transition observed**:** Traditional channels → Digital adoption
+* Business transition observed: Traditional channels → Digital adoption
 
 
 
