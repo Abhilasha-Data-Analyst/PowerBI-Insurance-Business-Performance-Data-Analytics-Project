@@ -579,12 +579,8 @@ https://github.com/user-attachments/assets/519ed777-f7ee-4cd5-a226-7cf3f9410576
 
 <img width="1280" height="720" alt="Image" src="https://github.com/user-attachments/assets/a5c8d3b5-1fd2-4410-9175-0438d239d1f0" />
 
-
-
-#### **Contact-**
-
-Abhilasha- Data Analyst
-
+#### **Contact**: 
+Abhilasha
 📧 Email: connectspace.abhilasha@gmail.com
 
 
